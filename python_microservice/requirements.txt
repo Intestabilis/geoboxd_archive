@@ -1,0 +1,6 @@
+fastapi==0.168.0
+uvicorn==0.56.0
+pydantic==2.14.4
+numpy==2.5.5
+onnxruntime==1.32.0
+sentence-transformers==6.3.0

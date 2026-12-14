@@ -1,0 +1,22 @@
+# Database for the web app. Published on host port 5433 so it does not
+# clash with a local PostgreSQL on 5432; start the backend with DATABASE_PORT=5433.
+services:
+  db:
+    build: ./db
+    container_name: geoboxd-db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: root
+      POSTGRES_DB: Geoboxd
+    ports:
+      - "5433:5432"
+    volumes:
+      - geoboxd-db-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d Geoboxd"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  geoboxd-db-data:

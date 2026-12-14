@@ -1,0 +1,17 @@
+# CPU build of torch: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+numpy==2.5.5
+pandas==3.1.2
+geopandas==1.2.1
+shapely==2.2.0
+scikit-learn==1.10.0
+sentence-transformers==6.3.0
+onnx==1.23.2
+onnxruntime==1.32.0
+onnxscript==0.7.2
+tqdm==4.70.1
+# used by 01 / 02 / 05 (not version-tested)
+h3
+requests
+matplotlib
+seaborn
